@@ -1,0 +1,42 @@
+{
+  "info": "Geospasi — GeoJSON optimization manifest",
+  "generated": "2026-06-07",
+  "tool": "scripts/optimize_geojson.py",
+  "strategy": "conservative — simplify + coordinate rounding + property filter",
+  "notes": "2 of 1315 features were already invalid in original source (sliver polygons); unchanged by optimization",
+  "files": [
+    {
+      "filename": "Batas_Kelurahan_Desa.geojson",
+      "original_size_mb": 49.1,
+      "optimized_size_mb": 0.96,
+      "reduction_percent": 98.0,
+      "feature_count": 1315,
+      "geometry_type": "MultiPolygon",
+      "tolerance": 0.001,
+      "precision": 5,
+      "property_fields_kept": ["nama", "kecamatan"]
+    },
+    {
+      "filename": "ekonomi.geojson",
+      "original_size_mb": 43.4,
+      "optimized_size_mb": 0.9,
+      "reduction_percent": 97.9,
+      "feature_count": 1315,
+      "geometry_type": "MultiPolygon",
+      "tolerance": 0.001,
+      "precision": 5,
+      "property_fields_kept": ["desa", "kecamatan", "hotel", "penginapan", "menara"]
+    },
+    {
+      "filename": "Garis_Pantai.geojson",
+      "original_size_mb": 23.5,
+      "optimized_size_mb": 0.02,
+      "reduction_percent": 99.9,
+      "feature_count": 1,
+      "geometry_type": "MultiLineString",
+      "tolerance": 0.005,
+      "precision": 5,
+      "property_fields_kept": []
+    }
+  ]
+}
